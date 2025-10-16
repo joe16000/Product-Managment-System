@@ -11,16 +11,16 @@ let submit = document.getElementById('submit')
 let search = document.getElementById('search')
 //Application Plan goes like this: 
 // 1- lahaja lowla nkhdmo total 
+
 function getTotal(){
-    if(price.value != ""){
-        let result = (+price.value + +taxes.value + +ads.value) - +discount.value 
-        total.innerHTML = result
-        total.style.background= "green"
-        
-    }
-    else{
-        total.innerHTML = "",
-        total.style.background= "red"
+    if(price.value != "" ){
+        let result = ( +price.value + +taxes.value + +ads.value ) - +discount.value
+    total.innerHTML = result
+    total.style.background = "green"
+    
+    } else{
+        total.innerHTML = ""
+        total.style.background = "orange"
     }
 }
 
