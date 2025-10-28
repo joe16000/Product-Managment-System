@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - John Doe Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">JD</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+        <div class="container">
+            <h1>Blog</h1>
+            <p>Thoughts, tutorials, and insights about web development</p>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="blog-content">
+        <div class="container">
+            <div class="blog-layout">
+                <main class="blog-main">
+                    <!-- Featured Post -->
+                    <article class="blog-post featured">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="post-badge">Featured</span>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> March 15, 2024</span>
+                                <span class="post-category">Web Development</span>
+                            </div>
+                            <h2><a href="#">The Future of React: What's Coming in 2024</a></h2>
+                            <p>Exploring the latest features and improvements in React, including concurrent rendering, server components, and new hooks that will change how we build web applications.</p>
+                            <div class="post-footer">
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                                <div class="post-stats">
+                                    <span><i class="far fa-eye"></i> 1.2k</span>
+                                    <span><i class="far fa-comment"></i> 24</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Regular Posts -->
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> March 10, 2024</span>
+                                <span class="post-category">JavaScript</span>
+                            </div>
+                            <h2><a href="#">Modern JavaScript: ES2024 Features You Need to Know</a></h2>
+                            <p>Dive into the latest JavaScript features including new array methods, improved async/await patterns, and syntax enhancements that make coding more efficient.</p>
+                            <div class="post-footer">
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                                <div class="post-stats">
+                                    <span><i class="far fa-eye"></i> 890</span>
+                                    <span><i class="far fa-comment"></i> 18</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-server"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> March 5, 2024</span>
+                                <span class="post-category">Backend</span>
+                            </div>
+                            <h2><a href="#">Building Scalable APIs with Node.js and Express</a></h2>
+                            <p>Learn best practices for creating RESTful APIs that can handle millions of requests. We'll cover caching, rate limiting, error handling, and deployment strategies.</p>
+                            <div class="post-footer">
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                                <div class="post-stats">
+                                    <span><i class="far fa-eye"></i> 1.5k</span>
+                                    <span><i class="far fa-comment"></i> 32</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> February 28, 2024</span>
+                                <span class="post-category">Design</span>
+                            </div>
+                            <h2><a href="#">CSS Grid vs Flexbox: When to Use Which?</a></h2>
+                            <p>A comprehensive guide to choosing between CSS Grid and Flexbox for different layout scenarios. Includes real-world examples and code snippets.</p>
+                            <div class="post-footer">
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                                <div class="post-stats">
+                                    <span><i class="far fa-eye"></i> 720</span>
+                                    <span><i class="far fa-comment"></i> 15</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> February 20, 2024</span>
+                                <span class="post-category">Security</span>
+                            </div>
+                            <h2><a href="#">Web Security Best Practices for Developers</a></h2>
+                            <p>Essential security measures every web developer should implement. We'll cover authentication, encryption, XSS prevention, and secure coding practices.</p>
+                            <div class="post-footer">
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                                <div class="post-stats">
+                                    <span><i class="far fa-eye"></i> 950</span>
+                                    <span><i class="far fa-comment"></i> 21</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> February 15, 2024</span>
+                                <span class="post-category">Performance</span>
+                            </div>
+                            <h2><a href="#">Optimizing Web Performance: A Complete Guide</a></h2>
+                            <p>Learn how to improve your website's loading speed, reduce bundle sizes, implement lazy loading, and optimize images for better user experience.</p>
+                            <div class="post-footer">
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                                <div class="post-stats">
+                                    <span><i class="far fa-eye"></i> 1.1k</span>
+                                    <span><i class="far fa-comment"></i> 28</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </main>
+
+                <!-- Sidebar -->
+                <aside class="blog-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Search</h3>
+                        <form class="search-form">
+                            <input type="text" placeholder="Search articles...">
+                            <button type="submit"><i class="fas fa-search"></i></button>
+                        </form>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="#">Web Development <span>(12)</span></a></li>
+                            <li><a href="#">JavaScript <span>(8)</span></a></li>
+                            <li><a href="#">React <span>(6)</span></a></li>
+                            <li><a href="#">Node.js <span>(5)</span></a></li>
+                            <li><a href="#">Design <span>(4)</span></a></li>
+                            <li><a href="#">Security <span>(3)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Recent Posts</h3>
+                        <ul class="recent-posts">
+                            <li>
+                                <a href="#">The Future of React: What's Coming in 2024</a>
+                                <span class="post-date">March 15, 2024</span>
+                            </li>
+                            <li>
+                                <a href="#">Modern JavaScript: ES2024 Features</a>
+                                <span class="post-date">March 10, 2024</span>
+                            </li>
+                            <li>
+                                <a href="#">Building Scalable APIs with Node.js</a>
+                                <span class="post-date">March 5, 2024</span>
+                            </li>
+                            <li>
+                                <a href="#">CSS Grid vs Flexbox</a>
+                                <span class="post-date">February 28, 2024</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Tags</h3>
+                        <div class="tags-cloud">
+                            <span class="tag">React</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">HTML</span>
+                            <span class="tag">API</span>
+                            <span class="tag">Security</span>
+                            <span class="tag">Performance</span>
+                            <span class="tag">Design</span>
+                            <span class="tag">Tutorial</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <a href="#" class="page-btn disabled"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="page-number active">1</a>
+                <a href="#" class="page-number">2</a>
+                <a href="#" class="page-number">3</a>
+                <a href="#" class="page-number">4</a>
+                <a href="#" class="page-btn">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 John Doe. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html#home">Home</a>
+                    <a href="index.html#about">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
